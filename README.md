@@ -3,7 +3,7 @@
 
 # Bitscoper CyberKit
 
-A Flutter application offering Bluetooth Low Energy Scanner, IPv4 Subnet Scanner, mDNS Scanner, UPnP Scanner, Route Tracer, TCP Port Scanner, Pinger, DNS Record Retriever, File Hash Calculator, String Hash Calculator, Base Encoder, Series URI Crawler, OGP Data Extractor, WHOIS Retriever, CVSS Calculator, Morse Code Translator, and Wi-Fi Details Viewer.
+A Flutter application offering Bluetooth Low Energy Scanner, IPv4 Subnet Scanner, mDNS Scanner, UPnP Scanner, Route Tracer, TCP Port Scanner, Pinger, DNS Record Retriever, File Hash Calculator, String Hash Calculator, Base Encoder, Series URI Crawler, OGP Data Extractor, WHOIS Retriever, CVSS Calculator, Morse Code Translator, and Wi-Fi Details Viewer
 
 [![No AI](https://raw.githubusercontent.com/nuxy/no-ai-badge/master/badge.svg)](#notes)
 [![Build, Release, and Deploy](https://github.com/bitscoper/bitscoper_cyberkit/actions/workflows/Build,%20Release,%20and%20Deploy.yaml/badge.svg)](https://github.com/bitscoper/bitscoper_cyberkit/actions/workflows/Build,%20Release,%20and%20Deploy.yaml)
@@ -14,6 +14,7 @@ A Flutter application offering Bluetooth Low Energy Scanner, IPv4 Subnet Scanner
 <a href="https://apt.izzysoft.de/packages/bitscoper.bitscoper_cyberkit/"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" height="48" alt="IzzyOnDroid F-Droid Repository" /></a>&nbsp;&nbsp;
 <a href="https://github.com/bitscoper/bitscoper_cyberkit/pkgs/container/bitscoper_cyberkit/"><img src="https://raw.githubusercontent.com/bitscoper/bitscoper/refs/heads/main/Custom_Logos/GitHub_Container_Registry.png" height="48" alt="GitHub Container Registry" /></a>&nbsp;&nbsp;<a href="https://gitlab.com/bitscoper/bitscoper_cyberkit/container_registry/"><img src="https://raw.githubusercontent.com/bitscoper/bitscoper/refs/heads/main/Custom_Logos/GitLab_Container_Registry.png" height="48" alt="GitLab Container Registry" /></a>&nbsp;&nbsp;
 <a href="https://quay.io/repository/bitscoper/bitscoper_cyberkit"><img src="https://raw.githubusercontent.com/quay/quay/refs/heads/master/static/img/quay-icon-stripe.png" height="48" alt="Red Hat Quay" /></a>&nbsp;&nbsp;<a href="http://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/bitscoper/bitscoper_cyberkit/"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" height="48" alt="Obtainium" /></a>
+
 </div>
 
 > [!WARNING]
