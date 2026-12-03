@@ -29,6 +29,6 @@ pluginManagement {
 
 plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
-    id("com.android.application") version "9.3.1" apply false // https://developer.android.com/build/releases/gradle-plugin
-    id("org.jetbrains.kotlin.android") version "2.4.10" apply false // https://plugins.gradle.org/plugin/org.jetbrains.kotlin.android
+    id("com.android.application") version "9.5.3" apply false // https://developer.android.com/build/releases/gradle-plugin
+    id("org.jetbrains.kotlin.android") version "2.5.0" apply false // https://plugins.gradle.org/plugin/org.jetbrains.kotlin.android
 }
